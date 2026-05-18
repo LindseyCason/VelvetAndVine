@@ -1,0 +1,216 @@
+/* ============================================================
+   MENU PAGE HEADER
+   ============================================================ */
+
+.menu-hero {
+  padding-top: calc(var(--nav-height) + clamp(3rem, 6vw, 6rem));
+  padding-bottom: clamp(3rem, 6vw, 6rem);
+  padding-inline: var(--section-padding-x);
+  text-align: center;
+  background-color: var(--warm-cream);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.menu-hero__eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--accent-brass);
+  margin-bottom: 1rem;
+}
+
+.menu-hero__heading {
+  font-family: var(--font-serif);
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  line-height: 1.1;
+  margin-bottom: 1.25rem;
+}
+
+.menu-hero__subtitle {
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  font-weight: 300;
+  line-height: 1.7;
+  color: rgba(17, 17, 17, 0.65);
+  max-width: 48ch;
+  margin-inline: auto;
+}
+
+
+/* ============================================================
+   EDITORIAL SPLIT LAYOUT
+   ============================================================ */
+
+.menu-split {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  min-height: 80vh;
+  padding-inline: var(--section-padding-x);
+  padding-bottom: var(--section-padding-y);
+  background-color: var(--warm-cream);
+}
+
+.menu-divider {
+  background-color: var(--accent-brass);
+  opacity: 0.35;
+  margin-block: clamp(3rem, 6vw, 5rem);
+}
+
+.menu-col {
+  padding: clamp(3rem, 6vw, 5rem) clamp(1.5rem, 3vw, 3rem);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+
+/* ============================================================
+   COLUMN IMAGE (featured anchor)
+   ============================================================ */
+
+.menu-col__image-wrap {
+  overflow: hidden;
+  position: relative;
+}
+
+.menu-col__image-wrap img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.8s var(--transition-smooth);
+}
+
+.menu-col__image-wrap:hover img {
+  transform: scale(1.03);
+}
+
+.menu-col__image-caption {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(17, 17, 17, 0.4);
+  margin-top: 0.6rem;
+  font-style: italic;
+}
+
+
+/* ============================================================
+   COLUMN LABEL
+   ============================================================ */
+
+.menu-col__label {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 2.5vw, 2.25rem);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--primary-moss);
+  padding-bottom: 1.25rem;
+  border-bottom: var(--brass-rule);
+}
+
+
+/* ============================================================
+   MENU ITEM LIST
+   ============================================================ */
+
+.menu-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid rgba(17, 17, 17, 0.08);
+  transition: padding-left var(--transition-smooth);
+}
+
+.menu-item:first-child {
+  padding-top: 0;
+}
+
+.menu-item:hover {
+  padding-left: 0.5rem;
+}
+
+.menu-item__name {
+  font-family: var(--font-serif);
+  font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+  font-weight: 600;
+  color: var(--matte-black);
+  letter-spacing: 0.01em;
+}
+
+.menu-item__desc {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 300;
+  font-style: italic;
+  color: rgba(17, 17, 17, 0.6);
+  line-height: 1.55;
+  max-width: 100%;
+}
+
+
+/* ============================================================
+   MENU FOOTER NOTE
+   ============================================================ */
+
+.menu-note {
+  background-color: var(--primary-moss);
+  color: var(--warm-cream);
+  text-align: center;
+  padding: clamp(3rem, 5vw, 4rem) var(--section-padding-x);
+}
+
+.menu-note__text {
+  font-family: var(--font-serif);
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  font-weight: 300;
+  font-style: italic;
+  letter-spacing: 0.05em;
+  color: rgba(253, 251, 247, 0.8);
+  max-width: 60ch;
+  margin-inline: auto;
+  line-height: 1.7;
+}
+
+.menu-note__cta {
+  margin-top: 2rem;
+}
+
+
+/* ============================================================
+   MOBILE — STACK COLUMNS
+   ============================================================ */
+
+@media (max-width: 820px) {
+  .menu-split {
+    grid-template-columns: 1fr;
+    padding-inline: 0;
+    min-height: unset;
+  }
+
+  .menu-divider {
+    display: none;
+  }
+
+  .menu-col {
+    padding-inline: var(--section-padding-x);
+  }
+
+  .menu-col--canine {
+    border-top: var(--brass-rule);
+    padding-top: clamp(3rem, 6vw, 5rem);
+  }
+}

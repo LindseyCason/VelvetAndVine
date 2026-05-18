@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velvet &amp; Vine — Premium Pet Hospitality &amp; Lifestyle Lounge</title>
+  <meta name="description" content="A sophisticated boutique lounge where premium hospitality meets intentional pet care. Workspaces, artisanal café, and curated retail for you and your companion.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/home.css">
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="site-nav" role="banner">
+    <a class="nav-logo" href="index.html">Velvet &amp; Vine</a>
+
+    <nav class="nav-links" role="navigation" aria-label="Main navigation">
+      <a href="index.html" class="is-active">The Lounge</a>
+      <a href="menu.html">The Menu</a>
+      <a href="reservations.html">Workspaces</a>
+      <a href="lookbook.html">The Lookbook</a>
+    </nav>
+
+    <a class="btn-nav-cta" href="reservations.html">Reserve a Space</a>
+
+    <button
+      class="nav-hamburger"
+      aria-expanded="false"
+      aria-controls="nav-drawer"
+      aria-label="Open navigation menu"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav-drawer" id="nav-drawer" aria-label="Mobile navigation" aria-hidden="true">
+      <a href="index.html" class="is-active">The Lounge</a>
+      <a href="menu.html">The Menu</a>
+      <a href="reservations.html">Workspaces</a>
+      <a href="lookbook.html">The Lookbook</a>
+      <a class="btn-nav-cta" href="reservations.html">Reserve a Space</a>
+    </nav>
+
+    <div class="nav-overlay" aria-hidden="true"></div>
+  </header>
+
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero-home" aria-label="Welcome to Velvet &amp; Vine">
+    <div class="hero-home__content">
+      <p class="hero-home__eyebrow">Premium Pet Hospitality</p>
+      <h1 class="hero-home__heading">Effortless Luxury for You and Your Companion</h1>
+      <p class="hero-home__subtitle">A sophisticated boutique lounge where premium hospitality meets intentional pet care.</p>
+      <a class="btn-primary" href="reservations.html">Book a Workspace</a>
+    </div>
+  </section>
+
+
+  <!-- ===================== OUR STORY ===================== -->
+  <section class="story" aria-labelledby="story-heading">
+    <div class="story__text" data-animate>
+      <p class="story__eyebrow">Our Story</p>
+      <h2 class="story__heading" id="story-heading">Where Elegance Meets Companionship</h2>
+      <p class="story__body">
+        Velvet &amp; Vine is a premium, boutique pet hospitality and lifestyle lounge. It isn't just a dog café or a standard daycare; it is a high-end, beautifully curated space designed equally for pets and their owners. We believe you shouldn't have to sacrifice your personal aesthetic to accommodate your companion. Step into an environment where both you and your pet are treated like VIPs — warm, unhurried, and deeply relaxing.
+      </p>
+    </div>
+    <div class="story__image" data-animate data-delay="1">
+      <img
+        src="images/story-lounge.png"
+        alt="Architectural detail of the Velvet &amp; Vine lounge interior"
+        width="825"
+        height="1024"
+        loading="eager"
+        fetchpriority="high"
+      >
+    </div>
+  </section>
+
+
+  <!-- ===================== THREE PILLARS ===================== -->
+  <section class="pillars" aria-labelledby="pillars-heading">
+    <div class="pillars__header">
+      <p class="pillars__eyebrow">What We Offer</p>
+      <h2 class="pillars__heading" id="pillars-heading">The Velvet &amp; Vine Experience</h2>
+    </div>
+
+    <div class="pillars__grid">
+      <article class="pillar-card" data-animate data-delay="1">
+        <p class="pillar-card__eyebrow">01</p>
+        <h3 class="pillar-card__heading">The Café &amp; Lounge</h3>
+        <p class="pillar-card__copy">An artisanal espresso and cocktail bar paired with a chef-curated canine menu. Every selection is sourced with intention, prepared with care, and served beautifully.</p>
+      </article>
+
+      <article class="pillar-card" data-animate data-delay="2">
+        <p class="pillar-card__eyebrow">02</p>
+        <h3 class="pillar-card__heading">The Concierge Workspaces</h3>
+        <p class="pillar-card__copy">Private, sound-proofed micro-booths with high-speed Wi-Fi and custom orthopedic dog daybeds. Work with complete focus while your companion rests in bespoke comfort.</p>
+      </article>
+
+      <article class="pillar-card" data-animate data-delay="3">
+        <p class="pillar-card__eyebrow">03</p>
+        <h3 class="pillar-card__heading">The Curated Retail</h3>
+        <p class="pillar-card__copy">An impeccably styled marketplace selling minimalist, high-quality international pet goods. Every object selected for its design, provenance, and lasting quality.</p>
+      </article>
+    </div>
+  </section>
+
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer" role="contentinfo">
+    <p class="site-footer__logo">Velvet &amp; Vine</p>
+
+    <nav class="site-footer__nav" aria-label="Footer navigation">
+      <a href="index.html">The Lounge</a>
+      <a href="menu.html">The Menu</a>
+      <a href="reservations.html">Workspaces</a>
+      <a href="lookbook.html">The Lookbook</a>
+    </nav>
+
+    <div class="site-footer__divider" aria-hidden="true"></div>
+
+    <div class="site-footer__copy">
+      <p>Velvet &amp; Vine &copy; 2026. Premium Pet Hospitality &amp; Lifestyle Lounge.</p>
+      <p class="site-footer__disclaimer">Reservations required for micro-booths. All dogs must remain accompanied by their VIP humans.</p>
+    </div>
+  </footer>
+
+
+  <script src="js/nav.js" defer></script>
+  <script src="js/scroll-animate.js" defer></script>
+</body>
+</html>

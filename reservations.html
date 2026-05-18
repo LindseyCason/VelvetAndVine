@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserve a Space — Velvet &amp; Vine</title>
+  <meta name="description" content="Book a Lounge Pass or private Concierge Micro-Booth at Velvet &amp; Vine. Sound-proofed workspaces with high-speed Wi-Fi and custom orthopedic dog daybeds.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/reservations.css">
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="site-nav" role="banner">
+    <a class="nav-logo" href="index.html">Velvet &amp; Vine</a>
+
+    <nav class="nav-links" role="navigation" aria-label="Main navigation">
+      <a href="index.html">The Lounge</a>
+      <a href="menu.html">The Menu</a>
+      <a href="reservations.html" class="is-active">Workspaces</a>
+      <a href="lookbook.html">The Lookbook</a>
+    </nav>
+
+    <a class="btn-nav-cta" href="reservations.html">Reserve a Space</a>
+
+    <button
+      class="nav-hamburger"
+      aria-expanded="false"
+      aria-controls="nav-drawer"
+      aria-label="Open navigation menu"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav-drawer" id="nav-drawer" aria-label="Mobile navigation" aria-hidden="true">
+      <a href="index.html">The Lounge</a>
+      <a href="menu.html">The Menu</a>
+      <a href="reservations.html" class="is-active">Workspaces</a>
+      <a href="lookbook.html">The Lookbook</a>
+      <a class="btn-nav-cta" href="reservations.html">Reserve a Space</a>
+    </nav>
+
+    <div class="nav-overlay" aria-hidden="true"></div>
+  </header>
+
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero-res" aria-labelledby="res-hero-heading">
+      <div class="hero-res__content">
+        <p class="hero-res__eyebrow">The Workspaces</p>
+        <h1 class="hero-res__heading" id="res-hero-heading">Your Workspace. Your Companion's Retreat.</h1>
+        <p class="hero-res__subtitle">Productivity and presence, beautifully reconciled.</p>
+      </div>
+    </section>
+
+
+    <!-- ===================== INTRO ===================== -->
+    <section class="res-intro" data-animate>
+      <p class="res-intro__eyebrow">Designed for Both of You</p>
+      <h2 class="res-intro__heading">Choose Your Experience</h2>
+      <p class="res-intro__copy">Whether you need an open creative space or complete acoustic privacy, every Velvet &amp; Vine workspace is designed with the same care: premium appointments for you, bespoke comfort for your dog.</p>
+    </section>
+
+
+    <!-- ===================== PRICING ===================== -->
+    <section class="pricing-section" aria-labelledby="pricing-heading">
+      <h2 class="pricing-section__heading" id="pricing-heading">Workspace Options</h2>
+
+      <div class="pricing-grid">
+
+        <!-- Card 1: Lounge Pass -->
+        <article class="pricing-card" data-animate data-delay="1">
+          <div class="pricing-card__header">
+            <p class="pricing-card__badge">Open Access</p>
+            <h3 class="pricing-card__title">Lounge Pass</h3>
+          </div>
+          <div class="pricing-card__body">
+            <div class="pricing-card__price">
+              $28 <span>/ half day &middot; $48 / full day</span>
+            </div>
+            <p class="pricing-card__desc">
+              Access to our plush common areas, high-speed Wi-Fi, and open seating layout. The social workspace, at its most relaxed.
+            </p>
+            <ul class="pricing-card__features" role="list">
+              <li>Plush communal seating &amp; café tables</li>
+              <li>High-speed Wi-Fi (300 Mbps)</li>
+              <li>Complimentary filtered water for you and your dog</li>
+              <li>Access to the full café &amp; canine menu</li>
+              <li>Flexible walk-in or advance booking</li>
+            </ul>
+            <a class="btn-ghost" href="#scheduler-container">Reserve a Lounge Pass</a>
+          </div>
+        </article>
+
+        <!-- Card 2: Micro-Booth -->
+        <article class="pricing-card" data-animate data-delay="2">
+          <div class="pricing-card__header">
+            <p class="pricing-card__badge">Private &amp; Sound-Proofed</p>
+            <h3 class="pricing-card__title">Concierge Micro-Booth</h3>
+          </div>
+          <div class="pricing-card__body">
+            <div class="pricing-card__price">
+              $65 <span>/ half day &middot; $110 / full day</span>
+            </div>
+            <p class="pricing-card__desc">
+              A private, acoustically-tuned workstation with ergonomic seating for you and a custom orthopedic daybed for your dog. Deep work, beautifully framed.
+            </p>
+            <ul class="pricing-card__features" role="list">
+              <li>Fully sound-proofed private booth</li>
+              <li>Ergonomic task chair &amp; height-adjustable desk</li>
+              <li>Custom orthopedic dog daybed (sized to your dog)</li>
+              <li>Dedicated charging hub &amp; dual monitor option</li>
+              <li>Priority café service to your booth</li>
+              <li>Complimentary welcome refreshment for both guests</li>
+            </ul>
+            <a class="btn-primary" href="#scheduler-container">Reserve a Micro-Booth</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+
+    <!-- ===================== SCHEDULER ===================== -->
+    <section class="scheduler-section" aria-labelledby="scheduler-heading">
+      <div class="scheduler-section__header">
+        <p class="scheduler-section__eyebrow">Step Two</p>
+        <h2 class="scheduler-section__heading" id="scheduler-heading">Select Your Date &amp; Time</h2>
+      </div>
+
+      <div id="scheduler-container" role="region" aria-label="Booking calendar">
+        <p class="scheduler-placeholder__icon">&#10022; &#10022; &#10022;</p>
+        <p class="scheduler-placeholder__text">
+          Your booking calendar will appear here. We partner with a best-in-class scheduling service to make reservations effortless — for you and your companion.
+        </p>
+        <p class="scheduler-placeholder__note">Scheduler integration pending</p>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer" role="contentinfo">
+    <p class="site-footer__logo">Velvet &amp; Vine</p>
+
+    <nav class="site-footer__nav" aria-label="Footer navigation">
+      <a href="index.html">The Lounge</a>
+      <a href="menu.html">The Menu</a>
+      <a href="reservations.html">Workspaces</a>
+      <a href="lookbook.html">The Lookbook</a>
+    </nav>
+
+    <div class="site-footer__divider" aria-hidden="true"></div>
+
+    <div class="site-footer__copy">
+      <p>Velvet &amp; Vine &copy; 2026. Premium Pet Hospitality &amp; Lifestyle Lounge.</p>
+      <p class="site-footer__disclaimer">Reservations required for micro-booths. All dogs must remain accompanied by their VIP humans.</p>
+    </div>
+  </footer>
+
+
+  <script src="js/nav.js" defer></script>
+  <script src="js/scroll-animate.js" defer></script>
+</body>
+</html>

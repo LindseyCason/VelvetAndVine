@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lookbook — Velvet &amp; Vine</title>
+  <meta name="description" content="Minimalist, high-quality goods curated for the design-conscious pet parent. Available exclusively in-store at Velvet &amp; Vine.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/lookbook.css">
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="site-nav" role="banner">
+    <a class="nav-logo" href="index.html">Velvet &amp; Vine</a>
+
+    <nav class="nav-links" role="navigation" aria-label="Main navigation">
+      <a href="index.html">The Lounge</a>
+      <a href="menu.html">The Menu</a>
+      <a href="reservations.html">Workspaces</a>
+      <a href="lookbook.html" class="is-active">The Lookbook</a>
+    </nav>
+
+    <a class="btn-nav-cta" href="reservations.html">Reserve a Space</a>
+
+    <button
+      class="nav-hamburger"
+      aria-expanded="false"
+      aria-controls="nav-drawer"
+      aria-label="Open navigation menu"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav-drawer" id="nav-drawer" aria-label="Mobile navigation" aria-hidden="true">
+      <a href="index.html">The Lounge</a>
+      <a href="menu.html">The Menu</a>
+      <a href="reservations.html">Workspaces</a>
+      <a href="lookbook.html" class="is-active">The Lookbook</a>
+      <a class="btn-nav-cta" href="reservations.html">Reserve a Space</a>
+    </nav>
+
+    <div class="nav-overlay" aria-hidden="true"></div>
+  </header>
+
+
+  <main>
+
+    <!-- ===================== HEADER ===================== -->
+    <header class="lookbook-header" aria-labelledby="lookbook-heading">
+      <p class="lookbook-header__eyebrow">The Curated Marketplace</p>
+      <h1 class="lookbook-header__heading" id="lookbook-heading">The Curated Marketplace</h1>
+      <p class="lookbook-header__subheading">Minimalist, high-quality goods curated for the design-conscious pet parent.</p>
+    </header>
+
+
+    <!-- ===================== EDITORIAL GRID ===================== -->
+    <section class="lookbook-grid" aria-label="Product lookbook">
+
+      <figure class="lookbook-item" data-animate>
+        <div class="lookbook-item__frame">
+          <img
+            src="images/retail-lookbook-1.png"
+            alt="Hand-thrown stoneware ceramic pet bowls in muted tones"
+            width="3000"
+            height="3000"
+            loading="lazy"
+          >
+        </div>
+        <figcaption class="lookbook-item__caption">
+          <h2 class="lookbook-item__name">Bespoke Ceramic Bowls</h2>
+          <p class="lookbook-item__availability">Available In-Store Only</p>
+        </figcaption>
+      </figure>
+
+      <figure class="lookbook-item" data-animate data-delay="1">
+        <div class="lookbook-item__frame">
+          <img
+            src="images/retail-lookbook-2.png"
+            alt="Handcrafted Italian leather collar with brushed hardware"
+            width="3000"
+            height="3000"
+            loading="lazy"
+          >
+        </div>
+        <figcaption class="lookbook-item__caption">
+          <h2 class="lookbook-item__name">Italian Leather Collars</h2>
+          <p class="lookbook-item__availability">Available In-Store Only</p>
+        </figcaption>
+      </figure>
+
+      <figure class="lookbook-item" data-animate data-delay="2">
+        <div class="lookbook-item__frame">
+          <img
+            src="images/retail-lookbook-3.png"
+            alt="Minimalist pet furniture in warm neutral tones"
+            width="3000"
+            height="3000"
+            loading="lazy"
+          >
+        </div>
+        <figcaption class="lookbook-item__caption">
+          <h2 class="lookbook-item__name">Neutral-Toned Aesthetic Pet Furniture</h2>
+          <p class="lookbook-item__availability">Available In-Store Only</p>
+        </figcaption>
+      </figure>
+
+      <figure class="lookbook-item" data-animate data-delay="3">
+        <div class="lookbook-item__frame">
+          <img
+            src="images/retail-lookbook-4.png"
+            alt="Minimalist travel accessories in a composed editorial arrangement"
+            width="825"
+            height="1024"
+            loading="lazy"
+          >
+        </div>
+        <figcaption class="lookbook-item__caption">
+          <h2 class="lookbook-item__name">Minimalist Travel Accessories</h2>
+          <p class="lookbook-item__availability">Available In-Store Only</p>
+        </figcaption>
+      </figure>
+
+    </section>
+
+
+    <!-- ===================== COLLECTION NOTE ===================== -->
+    <div class="lookbook-note">
+      <p class="lookbook-note__text">Available exclusively in-store. Visit us to explore the full collection — every piece is chosen with the same care we bring to every aspect of Velvet &amp; Vine.</p>
+    </div>
+
+  </main>
+
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer" role="contentinfo">
+    <p class="site-footer__logo">Velvet &amp; Vine</p>
+
+    <nav class="site-footer__nav" aria-label="Footer navigation">
+      <a href="index.html">The Lounge</a>
+      <a href="menu.html">The Menu</a>
+      <a href="reservations.html">Workspaces</a>
+      <a href="lookbook.html">The Lookbook</a>
+    </nav>
+
+    <div class="site-footer__divider" aria-hidden="true"></div>
+
+    <div class="site-footer__copy">
+      <p>Velvet &amp; Vine &copy; 2026. Premium Pet Hospitality &amp; Lifestyle Lounge.</p>
+      <p class="site-footer__disclaimer">Reservations required for micro-booths. All dogs must remain accompanied by their VIP humans.</p>
+    </div>
+  </footer>
+
+
+  <script src="js/nav.js" defer></script>
+  <script src="js/scroll-animate.js" defer></script>
+</body>
+</html>

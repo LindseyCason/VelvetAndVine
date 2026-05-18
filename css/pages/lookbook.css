@@ -1,0 +1,153 @@
+/* ============================================================
+   LOOKBOOK HEADER
+   ============================================================ */
+
+.lookbook-header {
+  background-color: var(--primary-moss);
+  color: var(--warm-cream);
+  padding-top: calc(var(--nav-height) + clamp(4rem, 8vw, 7rem));
+  padding-bottom: clamp(4rem, 8vw, 7rem);
+  padding-inline: var(--section-padding-x);
+  text-align: center;
+  position: relative;
+}
+
+.lookbook-header::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 48px;
+  height: 2px;
+  background-color: var(--accent-brass);
+}
+
+.lookbook-header__eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--accent-brass);
+  margin-bottom: 1.25rem;
+}
+
+.lookbook-header__heading {
+  font-family: var(--font-serif);
+  font-size: clamp(2.5rem, 5vw, 5rem);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: 0.03em;
+  margin-bottom: 1.5rem;
+  color: var(--warm-cream);
+}
+
+.lookbook-header__subheading {
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  font-weight: 300;
+  line-height: 1.75;
+  color: rgba(253, 251, 247, 0.65);
+  max-width: 52ch;
+  margin-inline: auto;
+}
+
+
+/* ============================================================
+   LOOKBOOK GRID
+   ============================================================ */
+
+.lookbook-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2px;
+  background-color: rgba(212, 175, 55, 0.2);
+}
+
+.lookbook-item {
+  background-color: var(--warm-cream);
+  position: relative;
+  overflow: hidden;
+}
+
+.lookbook-item__frame {
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  position: relative;
+}
+
+.lookbook-item__frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.8s var(--transition-smooth);
+}
+
+.lookbook-item:hover .lookbook-item__frame img {
+  transform: scale(1.05);
+}
+
+.lookbook-item__caption {
+  padding: 1.75rem 2rem 2rem;
+  border-top: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.lookbook-item__name {
+  font-family: var(--font-serif);
+  font-size: clamp(1.1rem, 1.8vw, 1.5rem);
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  color: var(--matte-black);
+  margin-bottom: 0.4rem;
+}
+
+.lookbook-item__availability {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 300;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-brass);
+}
+
+
+/* ============================================================
+   COLLECTION NOTE
+   ============================================================ */
+
+.lookbook-note {
+  background-color: var(--warm-cream);
+  padding: clamp(3rem, 5vw, 5rem) var(--section-padding-x);
+  text-align: center;
+  border-top: var(--brass-rule);
+}
+
+.lookbook-note__text {
+  font-family: var(--font-serif);
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  font-weight: 300;
+  font-style: italic;
+  color: rgba(17, 17, 17, 0.6);
+  max-width: 52ch;
+  margin-inline: auto;
+  line-height: 1.8;
+}
+
+
+/* ============================================================
+   MOBILE
+   ============================================================ */
+
+@media (max-width: 600px) {
+  .lookbook-grid {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+
+  .lookbook-item__caption {
+    padding: 1.25rem 1.5rem 1.5rem;
+  }
+}
