@@ -1,0 +1,29 @@
+:root {
+  /* Brand palette */
+  --primary-moss:  #1E3524;
+  --accent-brass:  #D4AF37;
+  --matte-black:   #111111;
+  --warm-cream:    #FDFBF7;
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', 'Playfair Display', serif;
+  --font-sans:  'Inter', 'Montserrat', sans-serif;
+
+  /* Spacing */
+  --section-padding-y: clamp(4rem, 8vw, 8rem);
+  --section-padding-x: clamp(1.5rem, 5vw, 6rem);
+
+  /* Motion */
+  --transition-smooth: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Elevation */
+  --shadow-ambient: 0 4px 24px rgba(17, 17, 17, 0.12), 0 1px 4px rgba(17, 17, 17, 0.08);
+  --shadow-hover:   0 8px 48px rgba(17, 17, 17, 0.18), 0 2px 8px rgba(17, 17, 17, 0.10);
+
+  /* Decorative */
+  --brass-rule: 2px solid var(--accent-brass);
+
+  /* Layout */
+  --nav-height: 72px;
+  --max-content-width: 1280px;
+}

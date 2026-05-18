@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Menu — Velvet &amp; Vine</title>
+  <meta name="description" content="An artisanal café menu for you and your companion. Single-origin espresso, craft cocktails, and a chef-curated canine menu.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/menu.css">
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="site-nav" data-nav="solid" role="banner">
+    <a class="nav-logo" href="index.html">
+      <img src="images/VelvetVineLogoBlack.png" alt="Velvet &amp; Vine" width="3000" height="3000">
+    </a>
+
+    <nav class="nav-links" role="navigation" aria-label="Main navigation">
+      <a href="index.html">The Lounge</a>
+      <a href="menu.html" class="is-active">The Menu</a>
+      <a href="reservations.html">Workspaces</a>
+      <a href="lookbook.html">The Lookbook</a>
+    </nav>
+
+    <a class="btn-nav-cta" href="reservations.html">Reserve a Space</a>
+
+    <button
+      class="nav-hamburger"
+      aria-expanded="false"
+      aria-controls="nav-drawer"
+      aria-label="Open navigation menu"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav-drawer" id="nav-drawer" aria-label="Mobile navigation" aria-hidden="true">
+      <a href="index.html">The Lounge</a>
+      <a href="menu.html" class="is-active">The Menu</a>
+      <a href="reservations.html">Workspaces</a>
+      <a href="lookbook.html">The Lookbook</a>
+      <a class="btn-nav-cta" href="reservations.html">Reserve a Space</a>
+    </nav>
+
+    <div class="nav-overlay" aria-hidden="true"></div>
+  </header>
+
+
+  <main>
+
+    <!-- ===================== PAGE HEADER ===================== -->
+    <section class="menu-hero" aria-labelledby="menu-heading">
+      <p class="menu-hero__eyebrow">Thoughtfully Curated</p>
+      <h1 class="menu-hero__heading" id="menu-heading">The Menu</h1>
+      <p class="menu-hero__subtitle">Every selection crafted with intention — for you, and for the one beside you.</p>
+    </section>
+
+
+    <!-- ===================== EDITORIAL SPLIT ===================== -->
+    <section class="menu-split" aria-label="Menu card">
+
+      <!-- HUMAN COLUMN -->
+      <div class="menu-col menu-col--human">
+
+        <figure class="menu-col__image-wrap">
+          <img
+            src="images/menu-human.png"
+            alt="Artisanal tray presentation with warm ambient lighting"
+            width="800"
+            height="1000"
+            loading="lazy"
+          >
+          <figcaption class="menu-col__image-caption">Single-origin, precision pulled</figcaption>
+        </figure>
+
+        <h2 class="menu-col__label">For the Humans</h2>
+
+        <ul class="menu-list" role="list">
+          <li class="menu-item">
+            <span class="menu-item__name">Artisanal Espresso</span>
+            <span class="menu-item__desc">Single-origin beans, precision pulled. Offered as espresso, lungo, cortado, or flat white — always brewed to order.</span>
+          </li>
+          <li class="menu-item">
+            <span class="menu-item__name">Craft Cocktails</span>
+            <span class="menu-item__desc">Curated seasonal profiles and classic serves. Ask your server for today's featured pour or choose from our signature list.</span>
+          </li>
+          <li class="menu-item">
+            <span class="menu-item__name">Organic Pastries</span>
+            <span class="menu-item__desc">Flaky, freshly baked daily selections. Sourced from local artisan bakeries; offerings rotate with the morning delivery.</span>
+          </li>
+          <li class="menu-item">
+            <span class="menu-item__name">Seasonal Still &amp; Sparkling</span>
+            <span class="menu-item__desc">Curated non-alcoholic options. House-infused waters, botanical sodas, and cold-pressed juices.</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- BRASS DIVIDER (1px grid column) -->
+      <div class="menu-divider" aria-hidden="true"></div>
+
+      <!-- CANINE COLUMN -->
+      <div class="menu-col menu-col--canine">
+
+        <figure class="menu-col__image-wrap">
+          <img
+            src="images/menu-canine.png"
+            alt="Gourmet canine treat beautifully presented on slate"
+            width="2816"
+            height="1536"
+            loading="lazy"
+          >
+          <figcaption class="menu-col__image-caption">All-natural, chef-curated canine cuisine</figcaption>
+        </figure>
+
+        <h2 class="menu-col__label">For the Canines</h2>
+
+        <ul class="menu-list" role="list">
+          <li class="menu-item">
+            <span class="menu-item__name">Custom-Steamed "Puccinos"</span>
+            <span class="menu-item__desc">Goat's milk foam, dusted with organic carob. Served at the perfect temperature for immediate enjoyment.</span>
+          </li>
+          <li class="menu-item">
+            <span class="menu-item__name">Dehydrated Charcuterie</span>
+            <span class="menu-item__desc">Chef-curated, single-ingredient premium proteins. Slow-dehydrated in-house from ethically sourced meats — no fillers, no preservatives.</span>
+          </li>
+          <li class="menu-item">
+            <span class="menu-item__name">Gourmet Artisan Treats</span>
+            <span class="menu-item__desc">All-natural, grain-free beautifully styled bites. Baked fresh with organic ingredients and presented as elegantly as everything else here.</span>
+          </li>
+          <li class="menu-item">
+            <span class="menu-item__name">Hydration Station</span>
+            <span class="menu-item__desc">Fresh, filtered still water served in our signature ceramic bowls — replenished throughout your visit at no charge.</span>
+          </li>
+        </ul>
+      </div>
+
+    </section>
+
+
+    <!-- ===================== FOOTER NOTE ===================== -->
+    <div class="menu-note">
+      <p class="menu-note__text">All canine menu items are crafted without onion, garlic, xylitol, grapes, or chocolate. Our kitchen is a space of care — for every guest.</p>
+      <div class="menu-note__cta">
+        <a class="btn-ghost" href="reservations.html">Reserve Your Table</a>
+      </div>
+    </div>
+
+  </main>
+
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="site-footer__logo">
+      <img src="images/VelvetVineLogoWhite.png" alt="Velvet &amp; Vine" width="3000" height="3000">
+    </div>
+
+    <nav class="site-footer__nav" aria-label="Footer navigation">
+      <a href="index.html">The Lounge</a>
+      <a href="menu.html">The Menu</a>
+      <a href="reservations.html">Workspaces</a>
+      <a href="lookbook.html">The Lookbook</a>
+    </nav>
+
+    <div class="site-footer__divider" aria-hidden="true"></div>
+
+    <div class="site-footer__copy">
+      <p>Velvet &amp; Vine &copy; 2026. Premium Pet Hospitality &amp; Lifestyle Lounge.</p>
+      <p class="site-footer__disclaimer">Reservations required for micro-booths. All dogs must remain accompanied by their VIP humans.</p>
+    </div>
+  </footer>
+
+
+  <script src="js/nav.js" defer></script>
+  <script src="js/scroll-animate.js" defer></script>
+</body>
+</html>

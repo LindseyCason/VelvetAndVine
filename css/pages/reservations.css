@@ -1,0 +1,188 @@
+/* ============================================================
+   HERO — RESERVATIONS
+   ============================================================ */
+
+.hero-res {
+  position: relative;
+  height: 70vh;
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.hero-res::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url('../../images/hero-NoText.png');
+  background-size: cover;
+  background-position: center bottom;
+  z-index: 0;
+}
+
+.hero-res::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    140deg,
+    rgba(17, 17, 17, 0.72) 0%,
+    rgba(30, 53, 36, 0.45) 55%,
+    rgba(17, 17, 17, 0.25) 100%
+  );
+  z-index: 1;
+}
+
+.hero-res__content {
+  position: relative;
+  z-index: 2;
+  color: var(--warm-cream);
+  padding-inline: var(--section-padding-x);
+  padding-top: calc(var(--nav-height) + 2rem);
+  max-width: min(680px, 90vw);
+}
+
+.hero-res__eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--accent-brass);
+  margin-bottom: 1.25rem;
+}
+
+.hero-res__heading {
+  font-family: var(--font-serif);
+  font-size: clamp(2.25rem, 4.5vw, 4.25rem);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: 0.02em;
+  margin-bottom: 1.25rem;
+}
+
+.hero-res__subtitle {
+  font-family: var(--font-sans);
+  font-size: clamp(0.9rem, 1.2vw, 1rem);
+  font-weight: 300;
+  line-height: 1.75;
+  color: rgba(253, 251, 247, 0.8);
+  max-width: 50ch;
+}
+
+
+/* ============================================================
+   INTRO COPY
+   ============================================================ */
+
+.res-intro {
+  padding: var(--section-padding-y) var(--section-padding-x);
+  text-align: center;
+  background-color: var(--warm-cream);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.res-intro__eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent-brass);
+  margin-bottom: 1rem;
+}
+
+.res-intro__heading {
+  font-family: var(--font-serif);
+  font-size: clamp(1.75rem, 3vw, 2.75rem);
+  font-weight: 400;
+  margin-bottom: 1.25rem;
+  max-width: 24ch;
+  margin-inline: auto;
+}
+
+.res-intro__copy {
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  font-weight: 300;
+  line-height: 1.8;
+  color: rgba(17, 17, 17, 0.7);
+  max-width: 60ch;
+  margin-inline: auto;
+}
+
+
+/* ============================================================
+   PRICING CARDS
+   ============================================================ */
+
+.pricing-section {
+  padding: var(--section-padding-y) var(--section-padding-x);
+  background-color: var(--warm-cream);
+}
+
+.pricing-section__heading {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 2.5vw, 2.25rem);
+  font-weight: 400;
+  text-align: center;
+  margin-bottom: clamp(2rem, 4vw, 3.5rem);
+  color: var(--matte-black);
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  max-width: 940px;
+  margin-inline: auto;
+}
+
+@media (max-width: 680px) {
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+  }
+}
+
+
+/* ============================================================
+   SCHEDULER CONTAINER
+   ============================================================ */
+
+.scheduler-section {
+  padding: var(--section-padding-y) var(--section-padding-x);
+  background-color: var(--primary-moss);
+}
+
+.scheduler-section__header {
+  text-align: center;
+  color: var(--warm-cream);
+  margin-bottom: clamp(2rem, 4vw, 3.5rem);
+}
+
+.scheduler-section__eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent-brass);
+  margin-bottom: 1rem;
+}
+
+.scheduler-section__heading {
+  font-family: var(--font-serif);
+  font-size: clamp(1.75rem, 3vw, 2.75rem);
+  font-weight: 400;
+  color: var(--warm-cream);
+}
+
+#scheduler-container {
+  max-width: 1000px;
+  margin-inline: auto;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  background-color: var(--warm-cream);
+  overflow: hidden;
+}
