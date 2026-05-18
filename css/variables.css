@@ -24,6 +24,6 @@
   --brass-rule: 2px solid var(--accent-brass);
 
   /* Layout */
-  --nav-height: 72px;
+  --nav-height: 96px;
   --max-content-width: 1280px;
 }
