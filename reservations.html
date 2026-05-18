@@ -16,12 +16,15 @@
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/pages/reservations.css">
+  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
 </head>
 <body>
 
   <!-- ===================== NAVBAR ===================== -->
   <header class="site-nav" role="banner">
-    <a class="nav-logo" href="index.html">Velvet &amp; Vine</a>
+    <a class="nav-logo" href="index.html">
+      <img src="images/VelvetVineLogoWhite.png" alt="Velvet &amp; Vine" width="3000" height="3000">
+    </a>
 
     <nav class="nav-links" role="navigation" aria-label="Main navigation">
       <a href="index.html">The Lounge</a>
@@ -142,11 +145,11 @@
       </div>
 
       <div id="scheduler-container" role="region" aria-label="Booking calendar">
-        <p class="scheduler-placeholder__icon">&#10022; &#10022; &#10022;</p>
-        <p class="scheduler-placeholder__text">
-          Your booking calendar will appear here. We partner with a best-in-class scheduling service to make reservations effortless — for you and your companion.
-        </p>
-        <p class="scheduler-placeholder__note">Scheduler integration pending</p>
+        <div
+          class="calendly-inline-widget"
+          data-url="https://calendly.com/velvetvine/30min?background_color=FDFBF7&text_color=111111&primary_color=D4AF37"
+          style="min-width:320px;height:700px;"
+        ></div>
       </div>
     </section>
 
@@ -155,7 +158,9 @@
 
   <!-- ===================== FOOTER ===================== -->
   <footer class="site-footer" role="contentinfo">
-    <p class="site-footer__logo">Velvet &amp; Vine</p>
+    <div class="site-footer__logo">
+      <img src="images/VelvetVineLogoWhite.png" alt="Velvet &amp; Vine" width="3000" height="3000">
+    </div>
 
     <nav class="site-footer__nav" aria-label="Footer navigation">
       <a href="index.html">The Lounge</a>
@@ -173,6 +178,7 @@
   </footer>
 
 
+  <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
   <script src="js/nav.js" defer></script>
   <script src="js/scroll-animate.js" defer></script>
 </body>

@@ -15,9 +15,9 @@
   content: "";
   position: absolute;
   inset: 0;
-  background-image: url('../../images/hero-reservation.png');
+  background-image: url('../../images/hero-NoText.png');
   background-size: cover;
-  background-position: center 35%;
+  background-position: center bottom;
   z-index: 0;
 }
 
@@ -180,48 +180,9 @@
 }
 
 #scheduler-container {
-  max-width: 800px;
+  max-width: 1000px;
   margin-inline: auto;
-  border: 1.5px dashed rgba(212, 175, 55, 0.5);
-  padding: 5rem 2.5rem;
-  text-align: center;
-  background-color: rgba(253, 251, 247, 0.04);
-  position: relative;
-}
-
-#scheduler-container::before {
-  content: "";
-  position: absolute;
-  inset: 8px;
-  border: 1px solid rgba(212, 175, 55, 0.12);
-  pointer-events: none;
-}
-
-.scheduler-placeholder__icon {
-  font-family: var(--font-serif);
-  font-size: 2rem;
-  color: rgba(212, 175, 55, 0.4);
-  margin-bottom: 1.25rem;
-  letter-spacing: 0.2em;
-}
-
-.scheduler-placeholder__text {
-  font-family: var(--font-sans);
-  font-size: 0.85rem;
-  font-weight: 300;
-  letter-spacing: 0.08em;
-  color: rgba(253, 251, 247, 0.45);
-  font-style: italic;
-  line-height: 1.8;
-  max-width: 40ch;
-  margin-inline: auto;
-}
-
-.scheduler-placeholder__note {
-  margin-top: 1.5rem;
-  font-family: var(--font-sans);
-  font-size: 0.72rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: rgba(212, 175, 55, 0.5);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  background-color: var(--warm-cream);
+  overflow: hidden;
 }

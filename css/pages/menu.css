@@ -1,3 +1,10 @@
+/* Black logo is used on this page — prevent the scroll invert */
+.site-nav .nav-logo img,
+.site-nav.is-scrolled .nav-logo img,
+.site-nav[data-nav="solid"] .nav-logo img {
+  filter: none;
+}
+
 /* ============================================================
    MENU PAGE HEADER
    ============================================================ */

@@ -9,7 +9,11 @@
   if (!header || !hamburger || !drawer || !overlay) return;
 
   // ---- Scroll: add .is-scrolled class ----
+  // Pages with data-nav="solid" always show the solid navbar regardless of scroll
+  var isSolid = header.dataset.nav === 'solid';
+
   function onScroll() {
+    if (isSolid) return;
     header.classList.toggle('is-scrolled', window.scrollY > 60);
   }
   window.addEventListener('scroll', onScroll, { passive: true });

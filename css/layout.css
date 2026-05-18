@@ -19,7 +19,8 @@
     box-shadow var(--transition-smooth);
 }
 
-.site-nav.is-scrolled {
+.site-nav.is-scrolled,
+.site-nav[data-nav="solid"] {
   background-color: rgba(253, 251, 247, 0.92);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
@@ -28,18 +29,22 @@
 
 /* Logo */
 .nav-logo {
-  font-family: var(--font-serif);
-  font-size: 1.5rem;
-  font-weight: 400;
-  letter-spacing: 0.1em;
-  color: var(--warm-cream);
   margin-right: auto;
-  white-space: nowrap;
-  transition: color var(--transition-smooth);
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
 }
 
-.site-nav.is-scrolled .nav-logo {
-  color: var(--matte-black);
+.nav-logo img {
+  height: 40px;
+  width: auto;
+  display: block;
+  transition: filter var(--transition-smooth);
+}
+
+.site-nav.is-scrolled .nav-logo img,
+.site-nav[data-nav="solid"] .nav-logo img {
+  filter: invert(1);
 }
 
 /* Desktop links */
@@ -69,12 +74,15 @@
   padding-bottom: 2px;
 }
 
-.site-nav.is-scrolled .nav-links a {
+.site-nav.is-scrolled .nav-links a,
+.site-nav[data-nav="solid"] .nav-links a {
   color: var(--matte-black);
 }
 
 .site-nav.is-scrolled .nav-links a:hover,
-.site-nav.is-scrolled .nav-links a.is-active {
+.site-nav.is-scrolled .nav-links a.is-active,
+.site-nav[data-nav="solid"] .nav-links a:hover,
+.site-nav[data-nav="solid"] .nav-links a.is-active {
   color: var(--accent-brass);
 }
 
@@ -121,7 +129,8 @@
     background-color var(--transition-smooth);
 }
 
-.site-nav.is-scrolled .nav-hamburger span {
+.site-nav.is-scrolled .nav-hamburger span,
+.site-nav[data-nav="solid"] .nav-hamburger span {
   background-color: var(--matte-black);
 }
 
@@ -217,12 +226,15 @@ body.nav-open                  { overflow: hidden; }
 }
 
 .site-footer__logo {
-  font-family: var(--font-serif);
-  font-size: 1.75rem;
-  font-weight: 400;
-  letter-spacing: 0.1em;
-  color: var(--warm-cream);
+  display: flex;
+  justify-content: center;
   margin-bottom: 1.5rem;
+}
+
+.site-footer__logo img {
+  height: 48px;
+  width: auto;
+  display: block;
 }
 
 .site-footer__nav {
